@@ -1,6 +1,6 @@
-# Super Mario Bros. Remastered
+# Super Mario Phoenix (Super Mario Bros. Remastered)
 
-Created by JoeMama
+Created by sano.senxpai
 
 # Tile Artists
 - Martin Lozano
@@ -11,7 +11,7 @@ Created by JoeMama
 - VannyArts
 
 # Programmers
-- JoeMama
+- sano.senxpai
 - aloelucidity
 
 # BG Artists
@@ -30,7 +30,7 @@ Created by JoeMama
 - GlacialSiren484
 
 # Level Design
-- JoeMama
+- sano.senxpai
 - amer241
 - Makerk6
 - SamButSam

@@ -14,7 +14,7 @@ signal level_time_changed
 
 const BASE64_CHARSET := "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
 
-const VERSION_CHECK_URL := "https://raw.githubusercontent.com/JHDev2006/smb1r-version/refs/heads/main/version.txt"
+const VERSION_CHECK_URL := "https://raw.githubusercontent.com/mikey177013/smb1r-version/refs/heads/main/version.txt"
 
 var entity_gravity := 10.0
 var entity_max_fall_speed := 280

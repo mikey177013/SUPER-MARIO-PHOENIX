@@ -86,7 +86,7 @@ func create_template() -> void:
 
 func download_fnt_text(file_path := "") -> PackedByteArray:
 	var http = HTTPRequest.new()
-	const GITHUB_URL = "https://raw.githubusercontent.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/refs/heads/main/"
+	const GITHUB_URL = "https://raw.githubusercontent.com/mikey177013/Super-Mario-Bros.-Remastered-Public/refs/heads/main/"
 	var url = GITHUB_URL + file_path.replace("res://", "")
 	add_child(http)
 	http.request_completed.connect(file_downloaded)

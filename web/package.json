@@ -1,0 +1,18 @@
+{
+  "name": "super-mario-phoenix",
+  "version": "1.0.2",
+  "private": true,
+  "description": "Super Mario Phoenix — A celebration of the original Super Mario Bros. games. Web showcase + playable demo.",
+  "author": "sano.senxpai",
+  "license": "MIT",
+  "homepage": "https://github.com/mikey177013/Super-Mario-Bros.-Remastered-Public",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mikey177013/Super-Mario-Bros.-Remastered-Public.git"
+  },
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "start": "npx --yes serve . -l 3000",
+    "build": "echo 'Static site — nothing to build'"
+  }
+}

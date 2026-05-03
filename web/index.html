@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+<meta name="theme-color" content="#5c94fc" />
+<meta name="description" content="Super Mario Phoenix — A celebration of the original Super Mario Bros. games, fully recreated with new levels, custom modes & a level editor." />
+<meta name="author" content="sano.senxpai" />
+<meta property="og:title" content="Super Mario Phoenix" />
+<meta property="og:description" content="A Remake / Celebration of the original Super Mario Bros. games — by sano.senxpai" />
+<meta property="og:image" content="/assets/icon.png" />
+<title>Super Mario Phoenix — by sano.senxpai</title>
+<link rel="icon" type="image/png" href="/assets/icon.png" />
+<link rel="apple-touch-icon" href="/assets/icon.png" />
+<link rel="preload" as="image" href="/assets/sprites/MarioBig.png" />
+<link rel="preload" as="image" href="/assets/sprites/Goomba.png" />
+<link rel="preload" as="image" href="/assets/sprites/StaticCoin.png" />
+<link rel="preload" as="image" href="/assets/sprites/DaySky.png" />
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<!-- ============== PRELOADER ============== -->
+<div id="preloader" aria-hidden="false">
+  <div class="preloader-inner">
+    <div class="pre-mario" aria-hidden="true"></div>
+    <h1 class="pre-title">SUPER MARIO PHOENIX</h1>
+    <p class="pre-sub">by sano.senxpai</p>
+    <div class="pre-bar"><div class="pre-bar-fill" id="preBarFill"></div></div>
+    <p class="pre-status" id="preStatus">Loading assets… 0%</p>
+    <p class="pre-tip" id="preTip">Tip: Press SPACE to jump</p>
+  </div>
+  <div class="pre-clouds"></div>
+</div>
+
+<!-- ============== HEADER ============== -->
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a href="#top" class="brand">
+      <img src="/assets/icon.png" alt="" class="brand-icon" width="40" height="40" />
+      <span class="brand-text">SMB <span class="accent">Phoenix</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#features">Features</a>
+      <a href="#characters">Characters</a>
+      <a href="#play">Play</a>
+      <a href="#download">Download</a>
+      <a href="#credits">Credits</a>
+      <a href="https://github.com/mikey177013/Super-Mario-Bros.-Remastered-Public" target="_blank" rel="noopener" class="cta-link">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============== HERO ============== -->
+<section class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="hero-clouds" aria-hidden="true">
+    <div class="cloud c1"></div>
+    <div class="cloud c2"></div>
+    <div class="cloud c3"></div>
+  </div>
+  <div class="hero-hills" aria-hidden="true"></div>
+
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">A celebration of a classic</p>
+      <h1 class="hero-title">
+        SUPER MARIO<br/><span class="title-accent">PHOENIX</span>
+      </h1>
+      <p class="hero-sub">
+        A fan-made remaster of the original Super Mario Bros. games — featuring new levels, custom modes, new characters, and a full level editor / custom level system.
+      </p>
+      <div class="hero-actions">
+        <a href="#play" class="btn btn-primary"><span>▶</span> Play Demo</a>
+        <a href="#download" class="btn btn-secondary">Download</a>
+      </div>
+      <div class="hero-meta">
+        <span class="badge">v1.0.2</span>
+        <span class="badge">Open Source</span>
+        <span class="badge">by sano.senxpai</span>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="float-mario" id="floatMario"></div>
+      <div class="float-coin coin-a"></div>
+      <div class="float-coin coin-b"></div>
+      <div class="float-mush"></div>
+      <div class="float-star"></div>
+      <div class="float-goomba"></div>
+    </div>
+  </div>
+
+  <div class="ground-strip" aria-hidden="true"></div>
+</section>
+
+<!-- ============== FEATURES ============== -->
+<section class="section" id="features">
+  <div class="container">
+    <h2 class="section-title">Features</h2>
+    <p class="section-sub">Everything you loved, rebuilt and remastered.</p>
+    <div class="grid features-grid">
+      <article class="card">
+        <div class="card-icon icon-coin"></div>
+        <h3>Four Games in One</h3>
+        <p>SMB1, The Lost Levels, SMB Special, and All Night Nippon — all faithfully recreated.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon icon-mushroom"></div>
+        <h3>Improved Physics</h3>
+        <p>Smoother, snappier movement and refined level design while keeping the classic feel.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon icon-star"></div>
+        <h3>Resource Packs</h3>
+        <p>Fully customize how the game looks and sounds with community resource packs.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon icon-fire"></div>
+        <h3>Custom Characters</h3>
+        <p>Add your own characters and play as anyone — the cast is up to you.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon icon-1up"></div>
+        <h3>Level Editor</h3>
+        <p>Build, share, and play community levels. Level Share Square partnered.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon icon-koopa"></div>
+        <h3>100% Open Source</h3>
+        <p>Built with Godot. Fork it, study it, or contribute on GitHub.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CHARACTERS ============== -->
+<section class="section section-alt" id="characters">
+  <div class="container">
+    <h2 class="section-title">Pick Your Hero</h2>
+    <p class="section-sub">Four playable characters, each with their own feel.</p>
+    <div class="character-roster">
+      <div class="char-card" data-char="mario">
+        <div class="char-sprite sprite-mario"></div>
+        <h3>Mario</h3>
+        <p>The balanced classic — perfect for any level.</p>
+      </div>
+      <div class="char-card" data-char="luigi">
+        <div class="char-sprite sprite-luigi"></div>
+        <h3>Luigi</h3>
+        <p>Higher jumps, slippery footing — for the bold.</p>
+      </div>
+      <div class="char-card" data-char="fire">
+        <div class="char-sprite sprite-fire"></div>
+        <h3>Fire Mario</h3>
+        <p>Power up and toss fireballs at any enemy in your way.</p>
+      </div>
+      <div class="char-card" data-char="koopa">
+        <div class="char-sprite sprite-koopa"></div>
+        <h3>Watch Out!</h3>
+        <p>Goombas and Koopas patrol every stage — don't get caught.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== PLAY DEMO ============== -->
+<section class="section" id="play">
+  <div class="container">
+    <h2 class="section-title">Play the Mini Demo</h2>
+    <p class="section-sub">A taste of Phoenix — runs ultra-smooth in your browser.</p>
+
+    <div class="game-frame">
+      <canvas id="gameCanvas" width="800" height="240" aria-label="Mini Mario runner demo"></canvas>
+      <div class="game-hud">
+        <div class="hud-item"><span class="hud-label">SCORE</span><span id="hudScore">000000</span></div>
+        <div class="hud-item"><span class="hud-label coin-pulse">×</span><span id="hudCoins">00</span></div>
+        <div class="hud-item"><span class="hud-label">WORLD</span><span>1-1</span></div>
+        <div class="hud-item"><span class="hud-label">TIME</span><span id="hudTime">400</span></div>
+      </div>
+      <div class="game-overlay" id="gameOverlay">
+        <div>
+          <h3>Tap or press SPACE to start</h3>
+          <p class="muted">Jump over Goombas. Collect coins. Don't fall!</p>
+          <button class="btn btn-primary" id="startBtn">▶ Start Demo</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="touch-controls" id="touchControls" aria-hidden="true">
+      <button class="tc tc-left"  id="tcLeft"  aria-label="Move left">◀</button>
+      <button class="tc tc-right" id="tcRight" aria-label="Move right">▶</button>
+      <button class="tc tc-jump"  id="tcJump"  aria-label="Jump">A</button>
+    </div>
+
+    <p class="play-hint">Controls: <kbd>←</kbd> <kbd>→</kbd> move · <kbd>SPACE</kbd> / <kbd>↑</kbd> jump · <kbd>R</kbd> restart</p>
+  </div>
+</section>
+
+<!-- ============== DOWNLOAD ============== -->
+<section class="section section-alt" id="download">
+  <div class="container">
+    <h2 class="section-title">Get the Full Game</h2>
+    <p class="section-sub">Download builds for desktop directly from GitHub.</p>
+    <div class="grid download-grid">
+      <a class="dl-card" href="https://github.com/mikey177013/Super-Mario-Bros.-Remastered-Public/releases" target="_blank" rel="noopener">
+        <div class="dl-icon">⊞</div>
+        <h3>Windows</h3>
+        <p>x86_64 / x86 / ARM</p>
+      </a>
+      <a class="dl-card" href="https://github.com/mikey177013/Super-Mario-Bros.-Remastered-Public/releases" target="_blank" rel="noopener">
+        <div class="dl-icon">🐧</div>
+        <h3>Linux</h3>
+        <p>x86_64 / ARM64</p>
+      </a>
+      <a class="dl-card" href="https://github.com/mikey177013/Super-Mario-Bros.-Remastered-Public/releases" target="_blank" rel="noopener">
+        <div class="dl-icon"></div>
+        <h3>macOS</h3>
+        <p>Unofficial fork</p>
+      </a>
+      <a class="dl-card" href="https://github.com/mikey177013/Super-Mario-Bros.-Remastered-Public" target="_blank" rel="noopener">
+        <div class="dl-icon">{ }</div>
+        <h3>Source</h3>
+        <p>Godot 4.6 dev 4</p>
+      </a>
+    </div>
+    <p class="disclaimer">
+      Requires an original SMB1 NES ROM to play the full game. None of the original assets are contained in the source code unless originally made by the team.
+    </p>
+  </div>
+</section>
+
+<!-- ============== CREDITS ============== -->
+<section class="section" id="credits">
+  <div class="container">
+    <h2 class="section-title">Credits</h2>
+    <p class="section-sub">Built with love by a passionate community.</p>
+    <div class="credits-grid">
+      <div class="cred-block">
+        <h4>Project Lead</h4>
+        <ul><li>sano.senxpai</li></ul>
+      </div>
+      <div class="cred-block">
+        <h4>Programmers</h4>
+        <ul><li>sano.senxpai</li><li>aloelucidity</li></ul>
+      </div>
+      <div class="cred-block">
+        <h4>Tile Artists</h4>
+        <ul><li>Martin Lozano</li><li>amer241</li><li>Hot Cross Bun</li><li>Diamond-Lock Productions</li><li>hdtv</li><li>VannyArts</li></ul>
+      </div>
+      <div class="cred-block">
+        <h4>Player Artist</h4>
+        <ul><li>GlacialSiren484</li></ul>
+      </div>
+      <div class="cred-block">
+        <h4>Composers</h4>
+        <ul><li>hdtv</li><li>amer241</li><li>Blindspuut</li><li>LeviR.star</li><li>aloelucidity</li></ul>
+      </div>
+      <div class="cred-block">
+        <h4>SFXs</h4>
+        <ul><li>QuagIsCool</li><li>LeviR.star</li><li>Trimint</li></ul>
+      </div>
+    </div>
+    <p class="muted center">See the full credits list in <code>credits.txt</code>.</p>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <div class="brand">
+        <img src="/assets/icon.png" alt="" width="32" height="32" />
+        <span class="brand-text">SMB <span class="accent">Phoenix</span></span>
+      </div>
+      <p class="muted small">A fan-made tribute. Not affiliated with Nintendo.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/mikey177013" target="_blank" rel="noopener">GitHub: mikey177013</a>
+      <a href="https://github.com/mikey177013/Super-Mario-Bros.-Remastered-Public" target="_blank" rel="noopener">Repository</a>
+      <a href="https://github.com/mikey177013/Super-Mario-Bros.-Remastered-Public/issues" target="_blank" rel="noopener">Report Issue</a>
+    </div>
+    <p class="muted small">© <span id="year"></span> sano.senxpai · Made with Godot Engine</p>
+  </div>
+</footer>
+
+<script src="/js/preloader.js" defer></script>
+<script src="/js/app.js" defer></script>
+<script src="/js/game.js" defer></script>
+</body>
+</html>
